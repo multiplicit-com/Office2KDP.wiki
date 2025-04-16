@@ -2,6 +2,13 @@
 
 Office2KDP is designed to work with **Microsoft Office for Windows**, specifically Excel and Word 2016 or newer.
 
+To get the full benefit of Office2KDP (including automated Word exports), you’ll need:
+
+- Microsoft Excel and Word for Windows (2016 or newer, or Office 365)
+- Macros enabled
+
+For all other platforms, the tool can still be useful - but manual setup will be required.
+
 ---
 
 ## Supported Platforms
@@ -41,13 +48,4 @@ If you're using a Mac, you have a few choices:
 - **LibreOffice / OpenOffice**: Not supported. Formulas and macros will break.
 - **Microsoft 365** (desktop app): Fully supported on Windows.
 
----
 
-## Summary
-
-To get the full benefit of Office2KDP (including automated Word exports), you’ll need:
-
-- Microsoft Excel and Word for Windows (2016 or newer)
-- Macros enabled
-
-For all other platforms, the tool can still be useful - but manual setup will be required.
