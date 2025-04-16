@@ -29,6 +29,5 @@ This wiki provides step-by-step guides, tips, and technical reference for using,
 
 ## 📌 About the Project
 
-For an overview of features, roadmap, licensing, and blog posts, visit the main repository:  
-[Office2KDP on GitHub](https://github.com/multiplicit-com/Office2KDP)
+For an overview of features, roadmap, licensing, and blog posts, visit the main repository: [Office2KDP on GitHub](https://github.com/multiplicit-com/Office2KDP)
 
